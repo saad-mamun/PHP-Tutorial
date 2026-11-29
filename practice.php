@@ -1,20 +1,14 @@
 <?php
 
 
-$password = "LitonALI123";
 
-$hash = password_hash($password, PASSWORD_DEFAULT);
+//Constant
 
+// define("SITE_NAME", "Chaldal");
+// echo SITE_NAME;
 
-
-if (password_verify($password, $hash)){
-    echo "Password is valid!";
-} else {
-    echo "Invalid password.";
-}
-
-
-
+// const PI = 3.1416;
+// echo PI;
 
 
 
