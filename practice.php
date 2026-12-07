@@ -1,14 +1,16 @@
 <?php
 
 
-for ($i = 1; $i <= 5; $i++) {
+//Break
+// $numbers = [1, 2, 3, 4, 5, 6];
 
-    if ($i == 3) {
-        continue;
-    }
-    echo $i . "\n";
-}
+// for ($i = 1; $i <= 5; $i++) {
 
+//     if ($i == 3) {
+//         break;
+//     }
+//     echo $i . "\n";
+// }
 
 
 
